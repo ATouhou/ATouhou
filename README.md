@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm ATouhou 👋
 
-<!--
-**ATouhou/ATouhou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Systems Architect & Fullstack Developer
 
-Here are some ideas to get you started:
+- **Roles:** Systems Architect, Fullstack Developer
+- **Stack:** LAMP (Linux, Apache, MySQL, PHP), React, JavaScript, AI
+- **Expertise:** Building robust end-to-end solutions, from backend architecture to modern frontend interfaces. Most of my best work is private, but I’m always exploring new frameworks and technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+When I’m not building systems, I’m usually studying how technology can amplify human potential — or just tinkering with new frameworks over good coffee.
+
+---
+
+## Interests
+- Artificial Intelligence
+- Human-computer interaction
+- Emerging frameworks & developer tools
+- Open source (ask me about my favorites!)
+
+---
+
